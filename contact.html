@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact et A propos - EFREI Informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/media/logo%20efrei.png" alt="Logo EFREI" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-title">Departement Informatique</span>
+          <span class="brand-subtitle">EFREI Paris</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="formations.html">Cours et formations</a>
+        <a href="equipe.html">Equipe enseignante</a>
+        <a href="vie-etudiante.html">Vie etudiante</a>
+        <a href="contact.html" aria-current="page">Contact / A propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1>Contact et A propos</h1>
+          <p class="lead">Un projet realise par notre equipe pour valoriser le departement informatique.</p>
+        </div>
+        <img src="assets/media/efrei-campus-paris.jpg" alt="Campus EFREI a Villejuif" class="page-hero-image">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Membres du groupe</h2>
+          <p>Le site a ete realise entierement par un seul membre.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-content">
+              <h3>Adrien Lombardin</h3>
+              <p>Conception, integration HTML/CSS/JS, contenu et finitions. A realise l ensemble du site.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <h2>Canaux de contact</h2>
+            <p>Choisissez la meilleure option selon votre besoin.</p>
+          </div>
+          <ul class="list-check">
+            <li>Demandes admissions et orientation.</li>
+            <li>Questions techniques sur les cursus.</li>
+            <li>Partenariats entreprises et projets.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Coordonnees</h3>
+          <p>Email : <span data-config="contact.email">contact-info@efrei.fr</span></p>
+          <p>Telephone : <span data-config="contact.phone">+33 1 23 45 67 89</span></p>
+          <p>Adresse : <span data-config="contact.address">30-32 avenue de la Republique</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Formulaire de contact</h2>
+          <p>Envoyez votre message au departement informatique.</p>
+        </div>
+        <form class="contact-form" data-validate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" data-required>
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" data-required>
+              <span class="form-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" data-required>
+            <span class="form-error" data-error-for="subject"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" data-required></textarea>
+            <span class="form-error" data-error-for="message"></span>
+          </div>
+          <button class="btn" type="submit">Envoyer le message</button>
+          <p class="form-success" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Planning du projet</h2>
+          <p>Nos grandes etapes de realisation.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Conception</h3>
+            <p>Wireframe, arborescence, structure technique.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Developpement</h3>
+            <p>Pages HTML, CSS, JS et integration responsive.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Ameliorations</h3>
+            <p>Animations, tests, optimisations UX.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Infos pratiques</h2>
+          <p>Retrouvez les ressources utiles.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>FAQ</h3>
+            <p><a href="contact/faq.html">Questions frequentes</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Mentions legales</h3>
+            <p><a href="contact/mentions-legales.html">Cadre legal</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Acces campus</h3>
+            <p><a href="contact/acces-campus.html">Plan et transport</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Presse</h3>
+            <p><a href="contact/presse.html">Ressources media</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Departement Informatique EFREI</h3>
+        <p>Merci pour votre message. Nous repondons rapidement.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="formations.html">Cours et formations</a>
+        <a href="equipe.html">Equipe enseignante</a>
+        <a href="vie-etudiante.html">Vie etudiante</a>
+        <a href="contact.html">A propos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

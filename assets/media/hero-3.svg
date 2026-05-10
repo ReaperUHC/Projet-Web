@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Illustration equipe">
+  <rect width="1200" height="700" fill="#f2e8dd"/>
+  <circle cx="260" cy="240" r="120" fill="#1f6f78"/>
+  <circle cx="600" cy="220" r="140" fill="#0d2235"/>
+  <circle cx="940" cy="260" r="120" fill="#f1736a"/>
+  <rect x="200" y="420" width="800" height="120" rx="24" fill="#fdfaf4"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Illustration campus">
+  <rect width="1200" height="700" fill="#e6f4f1"/>
+  <rect y="420" width="1200" height="280" fill="#fdfaf4"/>
+  <circle cx="200" cy="180" r="90" fill="#f0c358"/>
+  <rect x="160" y="260" width="300" height="210" rx="24" fill="#1f6f78"/>
+  <rect x="520" y="220" width="420" height="260" rx="26" fill="#0d2235"/>
+  <rect x="560" y="260" width="120" height="120" rx="16" fill="#f1736a"/>
+  <rect x="700" y="260" width="180" height="120" rx="16" fill="#f0c358"/>
+</svg>

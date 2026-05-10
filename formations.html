@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cours et formations - EFREI Informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/media/logo%20efrei.png" alt="Logo EFREI" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-title">Departement Informatique</span>
+          <span class="brand-subtitle">EFREI Paris</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="formations.html" aria-current="page">Cours et formations</a>
+        <a href="equipe.html">Equipe enseignante</a>
+        <a href="vie-etudiante.html">Vie etudiante</a>
+        <a href="contact.html">Contact / A propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="eyebrow">Cursus et programmes</p>
+          <h1>Cours et formations</h1>
+          <p class="lead">Des parcours progressifs et specialises pour former les ingenieurs et experts du numerique.</p>
+        </div>
+        <img src="assets/media/efrei-amphi.jpg" alt="Etudiants en amphitheatre EFREI" class="page-hero-image">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tableau des formations</h2>
+          <p>Vue d ensemble des parcours proposes par le departement.</p>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Parcours</th>
+                <th>Duree</th>
+                <th>Diplome</th>
+                <th>Temps fort</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cycle preparatoire</td>
+                <td>2 ans</td>
+                <td>Certificat EFREI</td>
+                <td>Fondamentaux scientifiques</td>
+              </tr>
+              <tr>
+                <td>Cycle ingenieur informatique</td>
+                <td>3 ans</td>
+                <td>Diplome d ingenieur</td>
+                <td>Projets industriels</td>
+              </tr>
+              <tr>
+                <td>Masteres specialises</td>
+                <td>1 an</td>
+                <td>MS EFREI</td>
+                <td>Expertise pointue</td>
+              </tr>
+              <tr>
+                <td>Alternance</td>
+                <td>2 a 3 ans</td>
+                <td>Diplome d ingenieur</td>
+                <td>Immersion entreprise</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <h2>Competences developpees</h2>
+            <p>Un socle commun solide avant les specialisations.</p>
+          </div>
+          <ul class="list-check">
+            <li>Algorithmique, qualite logicielle, tests.</li>
+            <li>Architecture cloud et devops.</li>
+            <li>Data engineering et visualisation.</li>
+            <li>Cybersecurite et gouvernance.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Formats d apprentissage</h3>
+          <ul class="list-clean">
+            <li>Projets semestriels encadres</li>
+            <li>Labs et ateliers pratiques</li>
+            <li>Intervenants professionnels</li>
+            <li>Simulations d entretien</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Agenda des temps forts</h2>
+          <p>Filtrez pour visualiser les evenements par cursus.</p>
+        </div>
+        <div class="agenda">
+          <div class="agenda-filters">
+            <button class="btn ghost" data-filter="all">Tout</button>
+            <button class="btn ghost" data-filter="ingenieur">Ingenieur</button>
+            <button class="btn ghost" data-filter="mastere">Mastere</button>
+            <button class="btn ghost" data-filter="alternance">Alternance</button>
+          </div>
+          <div class="agenda-list">
+            <article class="agenda-item" data-category="ingenieur">
+              <h3>Hackathon IA</h3>
+              <p>15 mai - Atelier intensif sur les modeles generatifs.</p>
+              <span>Cycle ingenieur</span>
+            </article>
+            <article class="agenda-item" data-category="mastere">
+              <h3>Conference cybersecurite</h3>
+              <p>22 mai - Interventions d experts industriels.</p>
+              <span>Mastere specialise</span>
+            </article>
+            <article class="agenda-item" data-category="alternance">
+              <h3>Forum entreprises</h3>
+              <p>29 mai - Rencontres avec les partenaires recruteurs.</p>
+              <span>Alternance</span>
+            </article>
+            <article class="agenda-item" data-category="ingenieur">
+              <h3>Demo day projets</h3>
+              <p>5 juin - Presentation des projets de fin d etudes.</p>
+              <span>Cycle ingenieur</span>
+            </article>
+            <article class="agenda-item" data-category="ingenieur">
+              <h3>Visite du campus partenaires</h3>
+              <p>12 mai - Parcours des labs et rencontres avec les equipes pedagogiques.</p>
+              <span>Cycle ingenieur</span>
+            </article>
+            <article class="agenda-item" data-category="alternance">
+              <h3>Atelier CV et entretien</h3>
+              <p>16 mai - Coaching pour preparer les candidatures en alternance.</p>
+              <span>Alternance</span>
+            </article>
+            <article class="agenda-item" data-category="mastere">
+              <h3>Table ronde data et cyber</h3>
+              <p>3 juin - Echanges autour des metiers et des tendances du secteur.</p>
+              <span>Mastere specialise</span>
+            </article>
+            <article class="agenda-item" data-category="ingenieur">
+              <h3>Soutenance de projets</h3>
+              <p>18 juin - Presentation des travaux menes en binome et en groupe.</p>
+              <span>Cycle ingenieur</span>
+            </article>
+            <article class="agenda-item" data-category="alternance">
+              <h3>Rencontre alumni</h3>
+              <p>25 juin - Retours d experience sur les parcours et les missions en entreprise.</p>
+              <span>Alternance</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Agenda complet</h2>
+          <p>Le calendrier Google ci-dessous est un agenda public d exemple. Les temps forts locaux sont listes plus haut sur la page.</p>
+        </div>
+        <div class="embed-card">
+          <div class="embed">
+            <iframe
+              title="Agenda du departement"
+              src="https://calendar.google.com/calendar/embed?src=fr.french%23holiday%40group.v.calendar.google.com&ctz=Europe%2FParis"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Resultats cles</h2>
+          <p>Des indicateurs concrets pour evaluer la formation.</p>
+        </div>
+        <div class="stat-strip">
+          <div class="panel">
+            <h3>96%</h3>
+            <p>Insertion a 6 mois</p>
+          </div>
+          <div class="panel">
+            <h3>180+</h3>
+            <p>Entreprises partenaires</p>
+          </div>
+          <div class="panel">
+            <h3>35</h3>
+            <p>Modules specialistes</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ambiances d apprentissage</h2>
+          <p>Des images pour illustrer les cursus.</p>
+        </div>
+        <div class="image-grid">
+          <article class="image-card">
+            <img src="assets/media/efrei-amphi.jpg" alt="Cours magistral EFREI">
+            <div class="card-content">
+              <h3>Cours magistraux</h3>
+              <p>Connaissances fondamentales et rigueur scientifique.</p>
+            </div>
+          </article>
+          <article class="image-card">
+            <img src="assets/media/efrei-ilab.jpg" alt="Travail en laboratoire EFREI">
+            <div class="card-content">
+              <h3>Travaux pratiques</h3>
+              <p>Ateliers en labo et projets concrets.</p>
+            </div>
+          </article>
+          <article class="image-card">
+            <img src="assets/media/efrei-campus-paris.jpg" alt="Campus EFREI">
+            <div class="card-content">
+              <h3>Vie de campus</h3>
+              <p>Espaces de coworking et equipements modernes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Aller plus loin</h2>
+          <p>Explorer les sous pages dediees a chaque parcours.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Parcours Ingenieur</h3>
+            <p><a href="formations/parcours-ingenieur.html">Details du cycle ingenieur</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Parcours Data</h3>
+            <p><a href="formations/parcours-data.html">Modules data et IA</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Parcours Cybersecurite</h3>
+            <p><a href="formations/parcours-cybersecurite.html">Specialisation securite</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>Alternance</h3>
+            <p><a href="formations/alternance.html">Rythme et accompagnement</a></p>
+          </article>
+          <article class="feature-card">
+            <h3>FAQ Admissions</h3>
+            <p><a href="formations/faq-admissions.html">Questions frequentes</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="badge-soft">Orientation</span>
+            <h2>Besoin d aide pour choisir un parcours ?</h2>
+            <p>Nos conseillers pedagogiques vous accompagnent.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn" href="contact.html">Prendre rendez-vous</a>
+            <a class="btn ghost" href="formations/faq-admissions.html">Voir la FAQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Departement Informatique EFREI</h3>
+        <p>Des formations reconnues et professionnalisantes.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="formations.html">Cours et formations</a>
+        <a href="equipe.html">Equipe enseignante</a>
+        <a href="vie-etudiante.html">Vie etudiante</a>
+        <a href="contact.html">A propos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

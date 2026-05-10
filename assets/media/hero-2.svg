@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Illustration laboratoire">
+  <rect width="1200" height="700" fill="#fdfaf4"/>
+  <rect x="100" y="120" width="420" height="360" rx="28" fill="#1f6f78"/>
+  <rect x="560" y="140" width="540" height="320" rx="28" fill="#0d2235"/>
+  <circle cx="260" cy="240" r="70" fill="#f0c358"/>
+  <circle cx="680" cy="280" r="90" fill="#f1736a"/>
+  <rect x="220" y="510" width="760" height="80" rx="20" fill="#e6f4f1"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Illustration vie etudiante">
+  <rect width="1200" height="700" fill="#e6f4f1"/>
+  <rect y="460" width="1200" height="240" fill="#fdfaf4"/>
+  <rect x="160" y="200" width="280" height="220" rx="24" fill="#f1736a"/>
+  <rect x="520" y="180" width="360" height="260" rx="28" fill="#0d2235"/>
+  <circle cx="960" cy="220" r="90" fill="#f0c358"/>
+</svg>

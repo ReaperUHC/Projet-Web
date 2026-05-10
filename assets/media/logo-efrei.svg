@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="90" viewBox="0 0 220 90" role="img" aria-label="Logo EFREI">
+  <rect width="220" height="90" rx="18" fill="#0d2235"/>
+  <rect x="18" y="18" width="54" height="54" rx="12" fill="#f0c358"/>
+  <path d="M34 54h22" stroke="#0d2235" stroke-width="6" stroke-linecap="round"/>
+  <path d="M34 36h22" stroke="#0d2235" stroke-width="6" stroke-linecap="round"/>
+  <text x="92" y="52" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" font-weight="700">EFREI</text>
+</svg>

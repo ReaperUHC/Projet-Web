@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Illustration atelier">
+  <rect width="1200" height="700" fill="#fdfaf4"/>
+  <rect x="140" y="180" width="420" height="320" rx="28" fill="#1f6f78"/>
+  <rect x="620" y="220" width="420" height="280" rx="28" fill="#f1736a"/>
+  <rect x="240" y="520" width="720" height="90" rx="22" fill="#e6f4f1"/>
+</svg>
